@@ -3,7 +3,7 @@
 ARG DEBIAN_IMAGE=docker.io/library/debian
 ARG DEBIAN_TAG=13-slim
 ARG ALPINE_IMAGE=docker.io/library/alpine
-ARG ALPINE_TAG=3.24
+ARG ALPINE_TAG=3.25
 
 # ---- Stage: nushell ----
 # Static musl build, so the same files run on both distros. setup.nu needs nu before anything else.
